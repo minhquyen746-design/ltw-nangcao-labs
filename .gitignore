@@ -1,0 +1,6 @@
+/vendor/
+.env
+/storage/logs/*.log
+/storage/backups/*.sql
+.DS_Store
+Thumbs.db

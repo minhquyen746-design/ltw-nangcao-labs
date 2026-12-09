@@ -1,0 +1,21 @@
+{
+  "name": "ltw-nangcao/training-management",
+  "description": "He thong quan ly dao tao truc tuyen - PHP OOP MVC + Repository + Service",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  }
+}
