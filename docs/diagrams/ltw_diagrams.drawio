@@ -1,0 +1,162 @@
+<mxfile host="app.diagrams.net" agent="LTW-OOP" version="24.0.0" pages="3">
+  <diagram id="usecase-page" name="1. Use Case Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="sys_box" value="He thong Quan ly Dao tao Truc tuyen (PHP OOP)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=14;fillColor=#f8fafc;strokeColor=#1e3a5f;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="260" y="40" width="640" height="720" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_student" value="Student" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="120" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_lecturer" value="Lecturer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="320" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_manager" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="500" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="340" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc1" value="Dang nhap / Dang ky / Dang xuat" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="440" y="90" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc2" value="Xem ho so ca nhan (Chong IDOR)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="440" y="180" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc3" value="Xem &amp; Dang ky khoa hoc" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="440" y="270" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc4" value="Xem SV (Che du lieu) &amp; Cham diem" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0369a1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="360" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc5" value="Quan ly Sinh vien &amp; Khoa hoc (CRUD)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="440" y="460" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc6" value="Xem Nhat ky He thong (Audit Logs)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="440" y="560" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc7" value="Sao luu Co so du lieu (.sql)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="440" y="650" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="act_student" target="uc1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="act_student" target="uc2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="act_student" target="uc3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="act_lecturer" target="uc1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="act_lecturer" target="uc4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="act_manager" target="uc1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="act_manager" target="uc5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="act_manager" target="uc6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="act_admin" target="uc1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="act_admin" target="uc5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="act_admin" target="uc6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="act_admin" target="uc7"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="class-page" name="2. Class Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c_db" value="Database&#xa;---&#xa;- instance: ?PDO&#xa;---&#xa;+ getConnection(): PDO" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e2e8f0;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_base_repo" value="BaseRepository (abstract)&#xa;---&#xa;# db: PDO&#xa;# table: string&#xa;---&#xa;+ findAll(): array&#xa;+ findById(id): ?array&#xa;+ deleteById(id): bool" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="320" y="40" width="240" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_user_repo" value="UserRepository&#xa;---&#xa;+ findByEmail(email): ?User&#xa;+ create(...): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#eff6ff;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="120" y="230" width="210" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_stu_repo" value="StudentRepository&#xa;---&#xa;+ getAllWithClass(): array&#xa;+ findByUserId(uid): ?array&#xa;+ create(Student): int&#xa;+ update(id, Student): bool" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#eff6ff;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="350" y="230" width="220" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_res_repo" value="ResultRepository&#xa;---&#xa;+ updateScoreAndRecalculate(): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#eff6ff;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="590" y="230" width="230" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_val_if" value="&lt;&lt;interface&gt;&gt;&#xa;ValidatorInterface&#xa;---&#xa;+ validate(data): array" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fef3c7;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="870" y="40" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_stu_val" value="StudentValidator&#xa;---&#xa;+ validate(data): array" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fffbeb;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="870" y="180" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_auth_srv" value="AuthService&#xa;---&#xa;- users: UserRepository&#xa;- audit: AuditService&#xa;---&#xa;+ attemptLogin(email, pass): bool&#xa;+ register(...): array&#xa;+ logout(): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dcfce7;strokeColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="120" y="400" width="230" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_stu_srv" value="StudentService&#xa;---&#xa;- repo: StudentRepository&#xa;- validator: StudentValidator&#xa;---&#xa;+ listForRole(role, uid): array&#xa;+ create(input): array&#xa;+ update(id, input): array" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dcfce7;strokeColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="380" y="400" width="230" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_mask_srv" value="DataMaskingService&#xa;---&#xa;+ maskPhone(phone): string&#xa;+ maskNationalId(cccd): string&#xa;+ maskEmail(email): string" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dcfce7;strokeColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="650" y="400" width="220" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_auth_ctrl" value="AuthController&#xa;---&#xa;+ login(Request): void&#xa;+ register(Request): void&#xa;+ logout(Request): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fce7f3;strokeColor=#be185d;" vertex="1" parent="1">
+          <mxGeometry x="120" y="600" width="230" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_stu_ctrl" value="StudentController&#xa;---&#xa;+ index(Request): void&#xa;+ show(Request): void&#xa;+ store(Request): void&#xa;+ delete(Request): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fce7f3;strokeColor=#be185d;" vertex="1" parent="1">
+          <mxGeometry x="380" y="600" width="230" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" style="endArrow=block;endFill=0;" edge="1" parent="1" source="c_user_repo" target="c_base_repo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel2" style="endArrow=block;endFill=0;" edge="1" parent="1" source="c_stu_repo" target="c_base_repo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel3" style="endArrow=block;endFill=0;" edge="1" parent="1" source="c_res_repo" target="c_base_repo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel4" style="dashed=1;endArrow=block;endFill=0;" edge="1" parent="1" source="c_stu_val" target="c_val_if"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel5" edge="1" parent="1" source="c_base_repo" target="c_db"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel6" edge="1" parent="1" source="c_auth_srv" target="c_user_repo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel7" edge="1" parent="1" source="c_stu_srv" target="c_stu_repo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel8" edge="1" parent="1" source="c_stu_srv" target="c_mask_srv"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel9" edge="1" parent="1" source="c_auth_ctrl" target="c_auth_srv"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="rel10" edge="1" parent="1" source="c_stu_ctrl" target="c_stu_srv"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="erd-page" name="3. ERD Database">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t_roles" value="roles&#xa;---&#xa;PK id&#xa;name (UNIQUE)&#xa;description" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_rp" value="role_permissions&#xa;---&#xa;PK,FK role_id&#xa;PK,FK permission_id" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#eff6ff;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="60" y="210" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_perm" value="permissions&#xa;---&#xa;PK id&#xa;name (UNIQUE)&#xa;description" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dbeafe;strokeColor=#1e40af;" vertex="1" parent="1">
+          <mxGeometry x="60" y="350" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_users" value="users&#xa;---&#xa;PK id&#xa;full_name&#xa;email (UNIQUE)&#xa;password_hash&#xa;FK role_id&#xa;is_active" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dcfce7;strokeColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="340" y="60" width="200" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_audit" value="audit_logs&#xa;---&#xa;PK id&#xa;FK user_id&#xa;action&#xa;target_table&#xa;target_id&#xa;ip_address&#xa;details&#xa;created_at" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fee2e2;strokeColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="340" y="260" width="200" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_dept" value="departments&#xa;---&#xa;PK id&#xa;code (UNIQUE)&#xa;name" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fef3c7;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="640" y="60" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_class" value="classes&#xa;---&#xa;PK id&#xa;code (UNIQUE)&#xa;name&#xa;FK department_id" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fef3c7;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="640" y="190" width="180" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_stu" value="students&#xa;---&#xa;PK id&#xa;FK user_id&#xa;student_code (UNIQUE)&#xa;full_name&#xa;email / phone / national_id&#xa;FK class_id&#xa;gpa" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e0f2fe;strokeColor=#0369a1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="350" width="210" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_course" value="courses&#xa;---&#xa;PK id&#xa;course_code (UNIQUE)&#xa;title&#xa;credits&#xa;FK lecturer_id&#xa;max_students" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f3e8ff;strokeColor=#7e22ce;" vertex="1" parent="1">
+          <mxGeometry x="920" y="60" width="200" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_enroll" value="enrollments&#xa;---&#xa;PK id&#xa;FK student_id&#xa;FK course_id&#xa;score&#xa;status" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f3e8ff;strokeColor=#7e22ce;" vertex="1" parent="1">
+          <mxGeometry x="920" y="350" width="200" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="er1" edge="1" parent="1" source="t_roles" target="t_users"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er2" edge="1" parent="1" source="t_roles" target="t_rp"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er3" edge="1" parent="1" source="t_perm" target="t_rp"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er4" edge="1" parent="1" source="t_users" target="t_audit"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er5" edge="1" parent="1" source="t_users" target="t_stu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er6" edge="1" parent="1" source="t_users" target="t_course"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er7" edge="1" parent="1" source="t_dept" target="t_class"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er8" edge="1" parent="1" source="t_class" target="t_stu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er9" edge="1" parent="1" source="t_stu" target="t_enroll"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="er10" edge="1" parent="1" source="t_course" target="t_enroll"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
