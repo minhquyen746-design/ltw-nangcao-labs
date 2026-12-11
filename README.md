@@ -1,4 +1,4 @@
-# Hệ thống Quản lý Đào tạo Trực tuyến (PHP OOP — LAB 01 đến LAB 04)
+# Hệ thống Quản lý Đào tạo Trực tuyến
 
 Kiến trúc: **MVC + Repository + Service** (PSR-4 Autoload, PDO Prepared Statements, Bootstrap 5).
 
@@ -6,7 +6,7 @@ Kiến trúc: **MVC + Repository + Service** (PSR-4 Autoload, PDO Prepared State
 - `docs/diagrams/ltw_diagrams.drawio`: Sơ đồ **Use Case**, **Class Diagram**, và **ERD** (mở bằng [app.diagrams.net](https://app.diagrams.net)).
 - `docs/TEST_CASES.md`: Bảng Test Case chức năng, bảo mật và kiểm thử CSDL.
 
-## Hướng dẫn cài đặt & chạy từ GitHub (Windows PHP 8 + MySQL 8)
+## Hướng dẫn
 1. Tải mã nguồn: `git clone https://github.com/minhquyen746-design/ltw-nangcao-labs.git`
 2. Tạo bộ nạp PSR-4: `composer dump-autoload`
 3. Cấu hình `.env`: `copy .env.example .env` và điền thông tin MySQL.
